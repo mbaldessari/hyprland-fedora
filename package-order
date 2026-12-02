@@ -15,6 +15,7 @@ BUILD_ORDER=(
     hyprtoolkit
     xdg-desktop-portal-hyprland
     hyprpaper
+    hyprpicker
     hyprland-guiutils
     hyprland
 )
