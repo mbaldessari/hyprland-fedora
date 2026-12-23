@@ -1,5 +1,5 @@
 Name:           hyprgraphics
-Version:        0.8.0
+Version:        0.9.0
 Release:        %autorelease -b1
 Summary:        Hyprland graphics and image utilities library
 
@@ -59,7 +59,7 @@ Development files for %{name}.
 %files
 %license LICENSE
 %doc README.md
-%{_libdir}/lib%{name}.so.7
+%{_libdir}/lib%{name}.so.8
 %{_libdir}/lib%{name}.so.%{version}
 
 %files devel
