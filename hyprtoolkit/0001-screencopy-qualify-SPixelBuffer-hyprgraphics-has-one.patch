@@ -1,0 +1,25 @@
+From b656e92b0bc2e2b1cb16371d5844e544b337bf7d Mon Sep 17 00:00:00 2001
+From: Vaxry <vaxry@vaxry.net>
+Date: Wed, 16 Dec 2026 19:54:30 +0100
+Subject: [PATCH] screencopy: qualify SPixelBuffer, hyprgraphics has one too
+
+---
+ src/screencopy/WaylandScreencopyFrame.cpp | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/screencopy/WaylandScreencopyFrame.cpp b/src/screencopy/WaylandScreencopyFrame.cpp
+index 623cb5e..6377fb8 100644
+--- a/src/screencopy/WaylandScreencopyFrame.cpp
++++ b/src/screencopy/WaylandScreencopyFrame.cpp
+@@ -58,7 +58,7 @@ std::expected<Hyprtoolkit::SPixelBuffer, eScreencopyError> CWaylandScreencopyFra
+     if (m_transform != HYPRUTILS_TRANSFORM_NORMAL)
+         pixels = Transform::pixelsToUpright(pixels, BOX.size(), m_transform);
+ 
+-    return SPixelBuffer{.size = BOX.size(), .data = std::move(pixels)};
++    return Hyprtoolkit::SPixelBuffer{.size = BOX.size(), .data = std::move(pixels)};
+ }
+ 
+ SP<IRendererTexture> CWaylandScreencopyFrame::texture(eImageFitMode fitMode) {
+-- 
+2.98.0
+
