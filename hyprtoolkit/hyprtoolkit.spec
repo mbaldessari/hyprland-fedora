@@ -1,5 +1,5 @@
 Name:           hyprtoolkit
-Version:        0.8.0
+Version:        0.9.0
 Release:        %autorelease
 Summary:        A modern C++ Wayland-native GUI toolkit
 
@@ -8,8 +8,8 @@ Summary:        A modern C++ Wayland-native GUI toolkit
 License:        BSD-3-Clause AND HPND-sell-variant
 URL:            https://github.com/hyprwm/hyprtoolkit
 Source:         %{url}/archive/v%{version}/%{name}-%{version}.tar.gz
-Patch0:         0001-screencopy-qualify-SPixelBuffer-hyprgraphics-has-one.patch
-Patch1:         0001-screencopy-explicitly-specify-SPixelBuffer-s-namespa.patch
+#Patch0:         0001-screencopy-qualify-SPixelBuffer-hyprgraphics-has-one.patch
+#Patch1:         0001-screencopy-explicitly-specify-SPixelBuffer-s-namespa.patch
 # https://fedoraproject.org/wiki/Changes/EncourageI686LeafRemoval
 ExcludeArch:    %{ix86}
 
@@ -69,7 +69,7 @@ Development files for %{name}.
 %license LICENSE
 %doc README.md
 %{_libdir}/lib%{name}.so.%{version}
-%{_libdir}/lib%{name}.so.8
+%{_libdir}/lib%{name}.so.9
 
 %files devel
 %doc README.md
